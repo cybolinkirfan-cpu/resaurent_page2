@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Ember | Haute Gastronomie & Luxury Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-content text-center">
+            <h1 class="brand-logo text-gold mb-3">L'Étoile Dorée</h1>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="luxury-navbar fixed-top">
+        <div class="container-fluid px-md-5 d-flex align-items-center justify-content-between">
+            <a href="#" class="navbar-brand brand-logo m-0">L'Étoile Dorée</a>
+            <nav class="d-none d-lg-flex align-items-center unique-nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#philosophy" class="nav-link">Philosophy</a>
+                <a href="#collection" class="nav-link">Signature</a>
+                <a href="#experience" class="nav-link">Experiences</a>
+                <a href="#specials" class="nav-link">Specials</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="d-flex align-items-center gap-4">
+                <a href="#reservation" class="btn-magnetic btn-luxury d-none d-sm-inline-block">
+                    <span class="btn-text">Reserve a Table</span>
+                </a>
+                <button class="mobile-nav-toggle d-lg-none" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-menu">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#philosophy" class="mobile-link">Philosophy</a>
+            <a href="#collection" class="mobile-link">Signature</a>
+            <a href="#experience" class="mobile-link">Experiences</a>
+            <a href="#specials" class="mobile-link">Specials</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#testimonials" class="mobile-link">Reviews</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#reservation" class="btn-luxury mt-4 w-100 text-center">Reserve Now</a>
+        </nav>
+    </div>
+
+    <main>
+        <section id="hero" class="hero-section position-relative d-flex align-items-center justify-content-center overflow-hidden">
+            <div class="hero-bg-parallax" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2069&auto=format&fit=crop');"></div>
+            <div class="hero-overlay-gradient"></div>
+            
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=600&auto=format&fit=crop" alt="Fine Culinary Art" class="floating-hero-img img-reveal d-none d-lg-block" data-parallax-speed="0.15">
+            
+            <div class="container position-relative z-2 text-center text-secondary">
+                <p class="text-gold subtitle-editorial mb-3 tracking-wide">MICHELIN-STARRED GASTRONOMY</p>
+                <h1 class="display-1 title-editorial text-uppercase mb-4">Poetry Written<br><span class="text-gold italic-editorial">On A Plate</span></h1>
+                <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-5">
+                    <a href="#collection" class="btn-magnetic btn-luxury"><span class="btn-text">Explore the Menu</span></a>
+                    <a href="#reservation" class="btn-magnetic btn-luxury-outline"><span class="btn-text">Book Experience</span></a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator-wrapper">
+                <span class="scroll-text text-gold">SCROLL DOWN</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="philosophy" class="philosophy-section reveal-section bg-beige text-dark">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 position-relative">
+                        <div class="image-wrapper-asymmetric">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1954&auto=format&fit=crop" alt="Executive Chef" class="img-fluid custom-rounded shadow-lg scroll-trigger-img">
+                            <div class="floating-accent-box bg-wine text-secondary p-4 d-none d-md-block">
+                                <h3 class="title-editorial text-gold mb-1">3 Stars</h3>
+                                <p class="small mb-0">Michelin Guide Excellence</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 ps-lg-5">
+                        <p class="text-gold subtitle-editorial mb-2">THE VISIONARY</p>
+                        <h2 class="title-editorial display-4 mb-4">Crafting the Future of Culinary Heritage</h2>
+                        <p class="lead-text mb-4 ">At L'Étoile Dorée, we transform high-end seasonal foraging into avant-garde sensory journeys. Each composition challenges structural boundaries while respecting absolute purity of taste.</p>
+                        <blockquote class="blockquote-custom mb-5">
+                            <p class="mb-0">"An ingredient has a soul. Our task is not to modify it, but to unveil its majestic narrative."</p>
+                            <cite class="text-gold d-block mt-2">— Chef Jean-Luc Marcelle</cite>
+                        </blockquote>
+                        
+                        <div class="timeline-interactive">
+                            <div class="timeline-item active" data-year="2018">
+                                <span class="timeline-year text-gold">2018</span>
+                                <span class="timeline-desc">Founded in Paris</span>
+                            </div>
+                            <div class="timeline-item" data-year="2021">
+                                <span class="timeline-year text-gold">2021</span>
+                                <span class="timeline-desc">Second Michelin Star Earned</span>
+                            </div>
+                            <div class="timeline-item" data-year="2025">
+                                <span class="timeline-year text-gold">2025</span>
+                                <span class="timeline-desc">Voted Global Culinary Landmark</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="collection" class="collection-section reveal-section bg-dark text-secondary">
+            <div class="container">
+                <div class="text-center mb-5 max-w-xl mx-auto">
+                    <p class="text-gold subtitle-editorial mb-2">LES CHEFS-D'ŒUVRE</p>
+                    <h2 class="title-editorial display-4 text-uppercase">The Signature Collection</h2>
+                    <p class="text-muted">A curation of our defining culinary creations designed to excite the senses.</p>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1000&auto=format&fit=crop" alt="Smoked Caviar Tartlet">
+                                <span class="badge-luxury bg-wine text-gold">Chef's Choice</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">Osetra Caviar Nest</h3>
+                                    <span class="panel-price text-gold">$110</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Chilled smoked caviar served on continuous layers of hand-pressed golden pastry and elderberry cream.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Cdh-4VLKs-ihzRweQD_DK9VcuL1JfEgBT4gVoyToAQ&s=10 alt="Wagyu A5 Masterpiece">
+                                <span class="badge-luxury bg-gold text-dark">Rare</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">A5 Miyazaki Forest</h3>
+                                    <span class="panel-price text-gold">$165</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Flame-seared authentic Wagyu served with shaved white truffles from Alba and wild chanterelle reduction.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1511018556340-d16986a1c194?q=80&w=1000&auto=format&fit=crop" alt="Deconstructed Citrus Dome">
+                                <span class="badge-luxury bg-wine text-gold">Seasonal</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">The Golden Sphere</h3>
+                                    <span class="panel-price text-gold">$75</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Deconstructed blood orange crystallizations inside a delicate hand-blown sugar geometric sculpture.</p>
+                            </div>
+                        </div>
+                    </div>
+                            <div class="col-lg-4 col-md-12">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://media.istockphoto.com/id/2169478596/photo/medium-rare-steak-cut-into-bite-sized-pieces-served-with-pepper-sauce-mashed-potatoes-and.webp?a=1&b=1&s=612x612&w=0&k=20&c=7m3awfthKhkeQv83JLvSPMBUnIDrdkd1eUAnY931uKk=" alt="Deconstructed Citrus Dome">
+                                <span class="badge-luxury bg-wine text-gold">Seasonal</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">Truffle Butter Wagyu Steak</h3>
+                                    <span class="panel-price text-gold">$75</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Premium Wagyu grilled to perfection, finished with black truffle butter and roasted vegetables.</p>
+                            </div>
+                        </div>
+                    </div>
+                                   <div class="col-lg-4 col-md-12">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://plus.unsplash.com/premium_photo-1719611418448-d77d769e8ede?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TG9ic3RlciUyMFRoZXJtaWRvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Deconstructed Citrus Dome">
+                                <span class="badge-luxury bg-wine text-gold">Seasonal</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">Lobster Thermidor</h3>
+                                    <span class="panel-price text-gold">$75</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Fresh lobster baked in a creamy Parmesan and herb sauce, served with garlic mashed potatoes.</p>
+                            </div>
+                        </div>
+                    </div>
+                                   <div class="col-lg-4 col-md-12">
+                        <div class="showcase-panel tilt-element">
+                            <div class="panel-img-wrap">
+                                <img src="https://plus.unsplash.com/premium_photo-1719424374525-cb40d517e447?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8U2FmZnJvbiUyMFNlYWZvb2QlMjBSaXNvdHRvfGVufDB8fDB8fHww" alt="Deconstructed Citrus Dome">
+                                <span class="badge-luxury bg-wine text-gold">Seasonal</span>
+                            </div>
+                            <div class="panel-content">
+                                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                    <h3 class="panel-title m-0">Saffron Seafood Risotto</h3>
+                                    <span class="panel-price text-gold">$75</span>
+                                </div>
+                                <p class="panel-desc  mb-0">Creamy Arborio rice infused with saffron, prawns, scallops, mussels, and Parmesan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+                </div>
+            
+            </div>
+                </div>
+            
+            </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section reveal-section bg-beige text-dark position-relative overflow-hidden">
+            <div class="split-parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="container position-relative z-2">
+                <div class="row">
+                    <div class="col-xl-6 offset-xl-6 col-lg-8 offset-lg-4">
+                        <div class="experience-card-stack">
+                            <div class="overlapping-card bg-glass p-5 mb-4 custom-rounded border-gold-subtle">
+                                <span class="text-gold font-monospace d-block mb-2">01 / ATMOSPHERE</span>
+                                <h3 class="title-editorial mb-3">The Sommelier Vault</h3>
+                                <p class=" mb-0">Access over 1,400 reserve vintages locked inside our custom temperature-controlled limestone architectural cellar.</p>
+                            </div>
+                            <div class="overlapping-card bg-glass p-5 mb-4 custom-rounded border-gold-subtle transform-right">
+                                <span class="text-gold font-monospace d-block mb-2">02 / EXCLUSIVITY</span>
+                                <h3 class="title-editorial mb-3">Private Atelier Dining</h3>
+                                <p class=" mb-0">An immersive, custom multi-course experience served directly inside the kitchen perimeter for a maximum of 6 esteemed guests.</p>
+                            </div>
+                            <div class="overlapping-card bg-glass p-5 custom-rounded border-gold-subtle">
+                                <span class="text-gold font-monospace d-block mb-2">03 / HARMONY</span>
+                                <h3 class="title-editorial mb-3">Symphonic Nocturnes</h3>
+                                <p class=" mb-0">Sip curated spirits accompanied by subtle acoustic harpists performing contemporary avant-garde melodies nightly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specials" class="specials-section reveal-section bg-wine text-secondary py-0">
+            <div class="container-fluid p-0">
+                <div class="row g-0 align-items-center">
+                    <div class="col-lg-6 position-relative min-vh-75 h-100">
+                        <div class="specials-image-container absolute-fill">
+                            <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=1500&auto=format&fit=crop" id="specialsMainImage" alt="Lobster Tail Masterpiece" class="w-100 h-100 object-fit-cover transition-fade">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 p-5 p-md-5 p-xl-7">
+                        <p class="text-gold subtitle-editorial mb-2">CRÈMERIE DU JOUR</p>
+                        <h2 class="title-editorial display-4 text-uppercase mb-5">Curated Seasonal Discoveries</h2>
+                        
+                        <div class="specials-menu-list">
+                            <div class="specials-menu-item active" data-img="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=1500&auto=format&fit=crop">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <h4 class="title-editorial text-gold m-0">Brittany Blue Lobster</h4>
+                                    <span class="font-monospace">$140</span>
+                                </div>
+                                <p class="small  mb-0">Poached in rich verbena butter, wild maritime herbs, crisp kelp tuille.</p>
+                            </div>
+                            <div class="specials-menu-item" data-img="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2069&auto=format&fit=crop">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <h4 class="title-editorial text-gold m-0">Wood-Fired Squab Confit</h4>
+                                    <span class="font-monospace">$95</span>
+                                </div>
+                                <p class="small  mb-0">Glazed with dark mountain honey, smoked parsnips, wild forest ash.</p>
+                            </div>
+                            <div class="specials-menu-item" data-img="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=600&auto=format&fit=crop">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <h4 class="title-editorial text-gold m-0">Grand Cru Soufflé</h4>
+                                    <span class="font-monospace">$55</span>
+                                </div>
+                                <p class="small  mb-0">72% Venezuelan single-origin cacao, Madagascar vanilla pod infusion smoke.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation" class="reservation-section reveal-section bg-dark text-secondary position-relative">
+            <div class="decor-circle-glow"></div>
+            <div class="container position-relative z-2">
+                <div class="row justify-content-center">
+                    <div class="col-xl-8 col-lg-10">
+                        <div class="booking-glass-card p-4 p-md-5 custom-rounded shadow-2xl border-gold-subtle text-center">
+                            <p class="text-gold subtitle-editorial mb-2">SECURE YOUR EXPERIENCE</p>
+                            <h2 class="title-editorial display-5 text-uppercase mb-5">Table Reservation</h2>
+                            
+                            <form id="luxuryReservationForm" class="text-start" novalidate>
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="floating-group">
+                                            <input type="text" id="resName" class="luxury-input" required placeholder=" ">
+                                            <label for="resName" class="luxury-label">Full Name</label>
+                                            <span class="error-msg">Please introduce yourself.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="floating-group">
+                                            <input type="email" id="resEmail" class="luxury-input" required placeholder=" ">
+                                            <label for="resEmail" class="luxury-label">Email Address</label>
+                                            <span class="error-msg">Provide a valid digital address.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="floating-group">
+                                            <select id="resGuests" class="luxury-input select-custom" required>
+                                                <option value="" disabled selected hidden></option>
+                                                <option value="1">1 Guest</option>
+                                                <option value="2">2 Guests</option>
+                                                <option value="4">4 Guests</option>
+                                                <option value="6">Private Atelier (6 max)</option>
+                                            </select>
+                                            <label for="resGuests" class="luxury-label">Party Size</label>
+                                            <span class="error-msg">Select party scale.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="floating-group">
+                                            <input type="date" id="resDate" class="luxury-input" required placeholder=" ">
+                                            <label for="resDate" class="luxury-label">Date</label>
+                                            <span class="error-msg">Select a target timeline.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="floating-group">
+                                            <select id="resTime" class="luxury-input select-custom" required>
+                                                <option value="" disabled selected hidden></option>
+                                                <option value="18:00">18:00 / First Seating</option>
+                                                <option value="20:30">20:30 / Gala Seating</option>
+                                                <option value="22:00">22:00 / Late Nocturne</option>
+                                            </select>
+                                            <label for="resTime" class="luxury-label">Preferred Hour</label>
+                                            <span class="error-msg">Choose timing.</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 mt-5 text-center">
+                                        <button type="submit" class="btn-magnetic btn-luxury px-5 py-3 w-100 w-md-auto">
+                                            <span class="btn-text">Transmit Request</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                            <div id="formSuccessState" class="form-success-overlay d-none d-flex flex-column align-items-center justify-content-center text-center p-4">
+                                <i class="bi bi-envelope-check text-gold display-3 mb-3"></i>
+                                <h3 class="title-editorial text-gold">Reservation Pending Authentication</h3>
+                                <p class=" max-w-md mx-auto">Your access parameters have been registered. A luxury experience concierge will phone or email you within 15 minutes to confirm alignment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section reveal-section bg-beige text-dark">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <p class="text-gold subtitle-editorial mb-2">VISUAL POETRY</p>
+                    <h2 class="title-editorial display-4 text-uppercase">The Architectural & Plates Gallery</h2>
+                </div>
+                
+                <div class="masonry-grid">
+                    <div class="masonry-item item-tall" data-src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600" alt="Artistic Presentation">
+                        <div class="masonry-overlay"><i class="bi bi-arrows-angle-expand text-gold"></i></div>
+                    </div>
+                    <div class="masonry-item" data-src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600" alt="Dining Room Splendor">
+                        <div class="masonry-overlay"><i class="bi bi-arrows-angle-expand text-gold"></i></div>
+                    </div>
+                    <div class="masonry-item item-wide" data-src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1200">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800" alt="Flambé Luxury">
+                        <div class="masonry-overlay"><i class="bi bi-arrows-angle-expand text-gold"></i></div>
+                    </div>
+                    <div class="masonry-item" data-src="https://images.unsplash.com/photo-1532636875304-0c8fe119ff9e?q=80&w=1200">
+                        <img src="https://images.unsplash.com/photo-1648977576265-523a4b7df3f4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d2FneXUlMjBwbGFjZW1lbnR8ZW58MHx8MHx8fDA%3D" alt="Wagyu Placement">
+                        <div class="masonry-overlay"><i class="bi bi-arrows-angle-expand text-gold"></i></div>
+                    </div>
+                    <div class="masonry-item item-tall" data-src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1200">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=600" alt="Plating Precision">
+                        <div class="masonry-overlay"><i class="bi bi-arrows-angle-expand text-gold"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-hidden="true">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+            <img class="lightbox-img" id="lightboxImg" src="" alt="Expanded Preview">
+        </div>
+
+        <section id="testimonials" class="testimonials-section reveal-section bg-dark text-secondary overflow-hidden">
+            <div class="container position-relative">
+                <div class="text-center mb-5">
+                    <p class="text-gold subtitle-editorial mb-2">CRITIQUES ET ÉLOGES</p>
+                    <h2 class="title-editorial display-4 text-uppercase">The Discerning Voice</h2>
+                </div>
+                
+                <div class="testimonial-cards-container row justify-content-center g-4">
+                    <div class="col-lg-4 col-md-6 card-reveal-delay">
+                        <div class="testimonial-premium-card bg-glass-dark p-5 custom-rounded h-100 d-flex flex-column justify-content-between border-gold-subtle">
+                            <div>
+                                <div class="stars text-gold mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                                <p class="review-text  mb-4">"The smoked caviar tartlet rewriting spatial laws of balance completely left our critical group astounded. Easily holds its position as the elite restaurant worldwide."</p>
+                            </div>
+                            <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary-subtle">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150" alt="Reviewer Portrait" class="rounded-circle reviewer-avatar">
+                                <div>
+                                    <h5 class="m-0 text-gold title-editorial">Hélène de Rostand</h5>
+                                    <small class="text-uppercase  tracking-wider">Le Figaro Gastronomique</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 card-reveal-delay">
+                        <div class="testimonial-premium-card bg-glass-dark p-5 custom-rounded h-100 d-flex flex-column justify-content-between border-gold-subtle">
+                            <div>
+                                <div class="stars text-gold mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                                <p class="review- mb-4">"L'Étoile Dorée is not an eating venue; it is an operatic experience. Jean-Luc handles acidity profiles like a premier musical mastermind conductor."</p>
+                            </div>
+                            <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary-subtle">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150" alt="Reviewer Portrait" class="rounded-circle reviewer-avatar">
+                                <div>
+                                    <h5 class="m-0 text-gold title-editorial">Marcus Sterling</h5>
+                                    <small class="text-uppercase  tracking-wider">Elite Culinary Critic</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal-section bg-beige text-dark p-0">
+            <div class="container-fluid p-0">
+                <div class="row g-0">
+                    <div class="col-lg-6 p-5 p-md-5 p-xl-7 d-flex flex-column justify-content-center">
+                        <p class="text-gold subtitle-editorial mb-2">REACH THE APEX</p>
+                        <h2 class="title-editorial display-4 text-uppercase mb-5">Location & Access</h2>
+                        
+                        <div class="row g-4 text-start">
+                            <div class="col-sm-6">
+                                <h4 class="title-editorial text-gold mb-2">The Sanctuary</h4>
+                                <p class=" mb-0">75 Avenue Montaigne,<br>75008 Paris, France</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h4 class="title-editorial text-gold mb-2">Digital Connections</h4>
+                                <p class=" mb-0">concierge@letoiledoree.com<br>+33 (0) 1 42 68 55 00</p>
+                            </div>
+                            <div class="col-12">
+                                <h4 class="title-editorial text-gold mb-2">Service Hours</h4>
+                                <p class=" mb-1">Wednesday — Sunday: 18:00 – 01:00</p>
+                                <p class="small text-gold font-monospace">Exclusive seating allocations apply. Cloakroom formal attire mandatory.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-circles d-flex gap-3 mt-5">
+                            <a href="#" class="social-circle-link" aria-label="Instagram Profile"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-circle-link" aria-label="Facebook Page"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-circle-link" aria-label="Maison Journal"><i class="bi bi-journal-text"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 map-container-wrap min-vh-50">
+                        <iframe class="grayscale-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.544131551693!2d2.3028246768782977!3d48.86690460010995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fc44df93b8f%3A0x6b77241285db2f4a!2sAv.%20Montaigne%2C%2075008%20Paris%2C%20France!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="luxury-footer bg-dark text-secondary pt-5 pb-4">
+        <div class="container">
+            <div class="row align-items-center g-4 justify-content-between border-bottom border-secondary-subtle pb-5">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h2 class="brand-logo text-gold mb-2">L'Étoile Dorée</h2>
+                    <p class="small  max-w-xs m-0 mx-auto mx-lg-0">Redefining aesthetic boundaries through culinary craftsmanship and multi-sensory storytelling frameworks.</p>
+                </div>
+                <div class="col-lg-5 col-md-8 ms-auto">
+                    <h5 class="title-editorial text-gold text-center text-md-start mb-3">La Correspondance Privée</h5>
+                    <form id="newsletterForm" class="footer-newsletter-form">
+                        <div class="input-group">
+                            <input type="email" class="luxury-input py-2" required placeholder="Enter email for private menus">
+                            <button class="btn-luxury px-3" type="submit" aria-label="Subscribe"><i class="bi bi-arrow-right"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="row pt-4 mt-2 align-items-center justify-content-between small ">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; 2026 L'Étoile Dorée. Designed with Absolute Discretion.
+                </div>
+                <div class="col-md-4 text-center text-md-end footer-legal-links">
+                    <a href="#" class=" text-decoration-none me-3">Privacy Axioms</a>
+                    <a href="#" class=" text-decoration-none">Terms of Attendance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Return to Top"><i class="bi bi-chevron-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
